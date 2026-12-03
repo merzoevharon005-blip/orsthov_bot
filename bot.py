@@ -14,7 +14,7 @@ apihelper.API_URL = "https://rapid-wave-4097.dn6vgrjn7v.workers.dev/bot{0}/{1}"
 # apihelper.proxy = {'https': 'socks5://...'} 
 
 # 3. Инициализируем бота как обычно
-bot = telebot.TeleBot("ВАШ_ТОКЕН_БОТА")
+bot = telebot.TeleBot("8275887470:AAHmRNj7-55WoMx5a2AHqM8s7UTfuE9-Tc4")
 
 TOKEN = os.getenv("BOT_TOKEN")
 if not TOKEN: raise ValueError("Не задан BOT_TOKEN")
